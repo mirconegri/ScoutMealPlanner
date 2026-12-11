@@ -1,9 +1,9 @@
-# 🏕️ Scout Meal Planner
+# Scout Meal Planner
 
 [![Python](https://img.shields.io/badge/Python-3.x-3776AB?style=for-the-badge&logo=python&logoColor=white)](https://www.python.org/)
 [![License](https://img.shields.io/badge/License-MIT-green?style=for-the-badge)](LICENSE)
 
-> 🌐 **<a href="https://scoutmealplanner.mirconegri.com" target="_blank">Visit the project website</a>**
+> **[Visit the project website](https://scoutmealplanner.mirconegri.com)**
 
 A Python console application that generates a randomized multi-day camp menu and a fully scaled shopping list, designed for scout groups cooking over a campfire with no oven or complex equipment.
 
@@ -38,14 +38,13 @@ Replaces a manual spreadsheet process that previously required roughly two hours
 - Per-person ingredient quantities (grams/ml) defined once in `meals_data.py` and automatically scaled by participant count
 - Generates three output files per run: a human-readable menu, a formatted shopping list, and a CSV for spreadsheet import
 - A fresh menu is produced on every run — no two trips get the same plan
-- Zero external dependencies — built entirely on the Python standard library
 
 ## Tech Stack
 
-- **Language:** Python 3.x
+- **Language:** Python 3.x (3.10 or later recommended, per `requirements.txt`)
 - **Standard library:** `random`, `collections.defaultdict`, `csv`
 
-No third-party packages required. Everything ships with a standard Python installation.
+`main.py` imports only the Python standard library. Note that `requirements.txt` also lists `openai` and `tk`, but neither is imported by `main.py`, so no third-party packages are needed to run the tool as committed.
 
 ## Project Structure
 
@@ -59,6 +58,7 @@ ScoutMealPlanner/
 │   ├── shopping_list.png
 │   └── menu.png
 ├── README.md
+├── CONTRIBUTING.md
 └── LICENSE
 ```
 
@@ -126,21 +126,9 @@ To add new meals or adjust quantities, edit `meals_data.py` directly. Each entry
 
 ## Contributing
 
-1. Fork the repository
-2. Create a feature branch (`git checkout -b feature/your-feature`)
-3. Commit your changes with a clear message
-4. Open a Pull Request
+See [CONTRIBUTING.md](CONTRIBUTING.md) for how to contribute.
 
-For bugs or ideas (e.g. dietary restriction filters or new meal templates), open an [Issue](https://github.com/mirconegri/ScoutMealPlanner/issues).
-
-### Author
-
-**Mirco Negri** — Computer Science @ UniTrento
-
-[![Portfolio](https://img.shields.io/badge/Portfolio-00599C?style=for-the-badge&logo=globe&logoColor=white)](https://mirconegri.github.io/Portfolio/)
-[![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/mirconegri)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/mirco-negri-263810225)
-[![Gmail](https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:mirconegri06@gmail.com)
+Maintained by **Mirco Negri** — Computer Science @ UniTrento.
 
 ## License
 
