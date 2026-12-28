@@ -47,12 +47,13 @@ def generate_menu(days, people):
         lunch_carbs = random.choice(base_meals["carbs"])
         lunch_protein = random.choice(base_meals["proteins"])
         lunch_veggie = random.choice(base_meals["veggies"])
-        lunch_fruit = random.choice(base_meals["fruits"])
 
         dinner_carbs = random.choice(base_meals["carbs"])
         dinner_protein = random.choice(base_meals["proteins"])
         dinner_veggie = random.choice(base_meals["veggies"])
-        dinner_fruit = random.choice(base_meals["fruits"])
+
+        # Two distinct fruits per day
+        lunch_fruit, dinner_fruit = random.sample(base_meals["fruits"], 2)
 
         # Format the menu for the current day
         menu.append(
